@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sync</title>
+</head>
+<body>
+  <h2 id="msg">Waiting...</h2>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById("msg").innerText = "Hello after 2 seconds!";
+    }, 2000);
+  </script>
+</body>
+</html>

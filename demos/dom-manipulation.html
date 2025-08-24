@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>DOM Manipulation</title></head>
+<body>
+  <h2 id="heading">Welcome</h2>
+  <button onclick="changeText()">Change Text</button>
+  <p id="msg"></p>
+
+  <script>
+    function changeText() {
+      document.getElementById("heading").innerText = "Changed using DOM!";
+      document.getElementById("msg").innerHTML = "<b>innerHTML also updated!</b>";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+</head>
+<body>
+  <h2>User Profile</h2>
+  <p id="profile"></p>
+
+  <script>
+    function User(name, age) {
+      this.name = name;
+      this.age = age;
+    }
+
+    let u1 = new User("Agilesh", 19);
+    document.getElementById("profile").innerText =
+      u1.name + " is " + u1.age + " years old.";
+  </script>
+</body>
+</html>

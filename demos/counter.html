@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+</head>
+<body>
+  <h2>Click Counter</h2>
+  <button onclick="document.getElementById('out').innerText = counter()">Click Me</button>
+  <p id="out">0</p>
+
+  <script>
+    function makeCounter() {
+      let count = 0;
+      return function() { return ++count; };
+    }
+    let counter = makeCounter();
+  </script>
+</body>
+</html>

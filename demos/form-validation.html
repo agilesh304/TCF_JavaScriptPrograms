@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+  <h2>Form Validation</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="username" placeholder="Enter Username"><br><br>
+    <input type="password" id="password" placeholder="Enter Password"><br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="output"></p>
+
+  <script>
+    function User(name, pass) {
+      let _password = pass;  // encapsulation
+      this.name = name;
+      this.checkPassword = function(p) {
+        return _password === p;
+      };
+    }
+
+    function validateForm() {
+      let uname = document.getElementById("username").value;
+      let pass = document.getElementById("password").value;
+
+      let user = new User(uname, "12345"); // demo password
+      if (user.checkPassword(pass)) {
+        document.getElementById("output").innerText = "✅ Login Success!";
+      } else {
+        document.getElementById("output").innerText = "❌ Invalid Credentials";
+      }
+      return false; // prevent actual form submit
+    }
+  </script>
+</body>
+</html>

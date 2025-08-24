@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+  <h2>Division Calculator</h2>
+  <input type="number" id="a" placeholder="Number A">
+  <input type="number" id="b" placeholder="Number B">
+  <button onclick="divide()">Divide</button>
+  <p id="result"></p>
+
+  <script>
+    function divide() {
+      let x = document.getElementById("a").value;
+      let y = document.getElementById("b").value;
+      document.getElementById("result").innerText =
+        (y == 0) ? "Cannot divide by zero" : "Result: " + (x/y);
+    }
+  </script>
+</body>
+</html>
